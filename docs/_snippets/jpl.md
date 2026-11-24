@@ -36,8 +36,14 @@ Counts
 (↑,≢) ⌸⍨ 1 2 1 2 1
 ```
 
-Inverse/obverse
+Subarrays
+
+```apl
+{; <\∘⍵˝ ≥ ⍳ ≢ ⍵}
 ```
+
+Inverse/obverse
+```apl
 str ← '24:00'
 
 serde ← (60∘⊥) ⍤ ((⍎¨)⇔(⍕˝)) ⍤ ((':'∘chopstring)⇔(':'∘joinstring)) NB. chopstring also works
