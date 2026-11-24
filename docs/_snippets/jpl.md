@@ -39,7 +39,7 @@ Counts
 Subarrays
 
 ```apl
-{; <\∘⍵˝ ≥ ⍳ ≢ ⍵}
+{;<\∘⍵˝≥⍳≢⍵}
 ```
 
 Inverse/obverse
