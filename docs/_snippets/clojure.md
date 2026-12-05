@@ -59,3 +59,10 @@ Elixir-style function clauses
   (repeat rep)
   (apply str)))
 ```
+
+Unlet and re-let
+
+```
+C-c l ; re-let
+C-c d ; unlet
+```
