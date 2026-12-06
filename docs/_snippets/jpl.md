@@ -6,6 +6,12 @@ description: JPL code snippets
 
 # JPL
 
+Fixed point
+
+```apl
+{⍵÷2} ⍣ ∞ ⊢ 55
+```
+
 Fixed point scan
 
 ```apl
