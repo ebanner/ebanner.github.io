@@ -42,7 +42,7 @@ Counts
 (↑,≢) ⌸⍨ 1 2 1 2 1
 ```
 
-Subarrays
+Get all subarrays
 
 ```apl
 {;<\∘⍵˝≥⍳≢⍵}
