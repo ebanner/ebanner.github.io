@@ -7,6 +7,26 @@ permalink: /posts/
 <h1>Posts</h1>
 
 <h3 style="margin-bottom: 0;">
+  <a href="/posts/prolog-idioms/">My favorite Prolog idioms</a>
+</h3>
+<p style="margin: 4px 0 0; color: #999; font-size: 14px;">
+  December 28, 2026
+</p>
+<p style="margin-top: 5px; color: #666; font-size: 16px;">
+  My favorite Prolog idioms
+</p>
+
+<h3 style="margin-bottom: 0;">
+  <a href="/posts/equal/">Testing whether all elements in a list are equal</a>
+</h3>
+<p style="margin: 4px 0 0; color: #999; font-size: 14px;">
+  October 25, 2026
+</p>
+<p style="margin-top: 5px; color: #666; font-size: 16px;">
+  Testing whether all elements in a list are equal
+</p>
+
+<h3 style="margin-bottom: 0;">
   <a href="/posts/weather-probability-problem/">Weather probability</a>
 </h3>
 <p style="margin: 4px 0 0; color: #999; font-size: 14px;">
